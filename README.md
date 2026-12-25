@@ -29,7 +29,7 @@ Feedback, bugs or ideas? DM me directly.
 > **Included Modifications & Improvements in this Repository:**
 > * ⚡ **HyperSend: Raw-TCP Fast-Path for Mobile Hotspot File Transfers:**
 >   - Integrated high-throughput streaming engine (`core/nectarlink-core/src/hypersend.rs`) tailored specifically for direct mobile hotspot connections (5 GHz 802.11ac/ax tethering).
->   - Bypasses userspace QUIC congestion limits using raw asynchronous TCP streaming with `TCP_NODELAY` and 512 KB chunk buffers, achieving **90+ MB/s** local transfer speeds.
+>   - Bypasses userspace QUIC congestion limits using raw asynchronous TCP streaming with `TCP_NODELAY` and 512 KB chunk buffers, designed to use the full speed of the hotspot link. Actual speed depends on the devices and signal.
 >   - Automatic mobile hotspot subnet detection (Samsung `10.15.x.x`, Android portable hotspot `192.168.43.x` / `192.168.49.x`, iOS `172.20.10.x`).
 >   - **100% Transparent & Clutter-Free:** Automatically activates when connected via mobile hotspot with zero separate UI needed, and silently falls back to standard NectarLink transfer if interrupted.
 > * 📶 **Hotspot Direct Connection & Offline Fixes:**
